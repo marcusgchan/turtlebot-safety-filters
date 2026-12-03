@@ -90,7 +90,7 @@ Launch node that publishes speed. The robot won't move until you run `hj_filter_
 ros2 run hj_filter nominal_node --ros-args -p speed:=0.18 -p yaw_rate:=0.0
 ```
 
-Now drive the robot to the intended start position and heading, and confirm with. Or you can use rviz2 and reset the pose:
+Now drive the robot to the intended start position and heading, and confirm with. Or you can use rviz2 and reset the pose. If you left origin at 0 in robot.json then you will need to set the pose near the map origin:
 
 ```bash
 ros2 topic echo /robot_pose --once
