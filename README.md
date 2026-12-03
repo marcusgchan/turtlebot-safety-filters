@@ -1,3 +1,7 @@
+## Introduction
+
+The following explains how to run turtlebot3 with optimized_dp package. If you are interested to run with the learned HJ safety filter, checkout [hj_reach_filter_robot_setup.md](hj_reach_filter_robot_setup.md)
+
 ## Compute offline
 
 In optimized_dp run. You can copy over the file from examples/turtlebot_4d_avoid_test.py in this repo to optimized_dp as it is slightly different:

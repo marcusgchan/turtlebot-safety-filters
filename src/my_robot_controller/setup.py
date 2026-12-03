@@ -34,6 +34,7 @@ setup(
             "safety_filter = my_robot_controller.safety_filter:main",
             "obstacle_detector = my_robot_controller.obstacle_detector:main",
             "debug_visualizer = my_robot_controller.debug_visualizer:main",
+            "robot_pose_publisher = my_robot_controller.robot_pose_publisher:main",
         ],
     },
 )
