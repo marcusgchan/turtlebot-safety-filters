@@ -1,6 +1,6 @@
 # Running the learned HJ reach filter (turtlebot-hj-safety-filter) on TurtleBot3
 
-This assumes that your ros environment is fully setup and you can connect to the robot. It also assumes you have the current repo cloned under ~/repos/ros_ws and the (turtlebot-hj-safety-filter)[https://github.com/lunaS112/turtlebot-hj-safety-filter/tree/stage2-learned-reach-filter] cloned under ~/repos/turtlebot-hj-safety-filter.
+This assumes that your ros environment is fully setup and you can connect to the robot. It also assumes you have the current repo cloned under ~/repos/ros_ws and the [turtlebot-hj-safety-filter](https://github.com/lunaS112/turtlebot-hj-safety-filter/tree/stage2-learned-reach-filter) cloned under ~/repos/turtlebot-hj-safety-filter.
 
 ## 0. Build
 
