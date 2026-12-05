@@ -80,7 +80,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Model used by the TurtleBot3 launch files (burger, waffle, or waffle_pi).
-ENV TURTLEBOT3_MODEL=waffle
+ENV TURTLEBOT3_MODEL=burger
+ENV ROS_DOMAIN_ID=32
 
 # --- rosdep ---
 RUN rosdep init && rosdep update
